@@ -1,0 +1,13 @@
+# Runtime only: no torch, no scikit-learn. Python 3.12 or 3.13.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pydantic>=2.7,<3
+httpx>=0.27,<1
+numpy>=1.26,<3
+onnxruntime>=1.20,<2
+tokenizers>=0.20,<1
+langchain-core>=1.0,<2
+langchain-openai>=1.0,<2
+langgraph>=1.0,<2
+mcp>=2,<3
+streamlit>=1.50,<2

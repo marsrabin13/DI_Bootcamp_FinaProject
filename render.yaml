@@ -1,0 +1,12 @@
+# Render blueprint for the API. Render asks for the values marked sync: false; both may stay empty.
+services:
+  - type: web
+    name: bidscope-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: HF_TOKEN
+        sync: false
+      - key: BIDSCOPE_API_KEY
+        sync: false

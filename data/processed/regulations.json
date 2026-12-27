@@ -1,0 +1,853 @@
+[
+ {
+  "id": "RA-5-a",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "5(a)",
+  "title": "Definition: Approved Budget for the Contract",
+  "text": "Approved Budget for the Contract (ABC) refers to the budget for the contract duly approved by the Head of the Procuring Entity, as provided for in the General Appropriations Act or other authorized source of funds, in the case of National Government Agencies (NGAs) [...]",
+  "topics": [
+   "abc",
+   "budget",
+   "definition"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "b58495183101"
+ },
+ {
+  "id": "IRR-5-b",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "5(b)",
+  "title": "Definition: Beneficial Owner",
+  "text": "Beneficial Owner refers to a natural person who: (i) ultimately owns or dominantly influences the management or policies of the juridical entity; or (ii) exercises ultimate effective control over the juridical entity;",
+  "topics": [
+   "beneficial ownership",
+   "definition"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "575d8b25f96e"
+ },
+ {
+  "id": "IRR-5-f",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "5(f)",
+  "title": "Definition: Bids and Awards Committee",
+  "text": "Bids and Awards Committee (BAC) refers to the Committee established in accordance with Rule V of this IRR;",
+  "topics": [
+   "bac",
+   "definition"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "658bfb252bc4"
+ },
+ {
+  "id": "IRR-5-g",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "5(g)",
+  "title": "Definition: Blacklisting",
+  "text": "Blacklisting refers to an administrative penalty imposed by the HoPE which prohibits a person or an entity, including its affiliates, from participating in all government procurement activities during the period of disqualification. The rules on Blacklisting are included in Rule XXI of this IRR;",
+  "topics": [
+   "blacklisting",
+   "definition",
+   "affiliates"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "8872200f6ab2"
+ },
+ {
+  "id": "IRR-5-r",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "5(r)",
+  "title": "Definition: Infrastructure Projects",
+  "text": "Infrastructure Projects include the construction, improvement, rehabilitation, demolition, repair, restoration, or maintenance of roads and bridges, railways, airports, seaports, communication facilities, civil works components of information technology projects, irrigation, flood control and drainage, water supply, sanitation, sewerage and solid waste management systems, shore protection, energy/power and electrification facilities, national buildings, school buildings, hospital buildings, and other related construction projects of the government. For purposes of, and throughout this IRR, the term \"Infrastructure Projects\" shall have the same meaning as, and shall be used interchangeably with, \"civil works\" or \"works;\"",
+  "topics": [
+   "infrastructure",
+   "definition",
+   "scope"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "c9a56920007f"
+ },
+ {
+  "id": "IRR-5-t",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "5(t)",
+  "title": "Definition: Legal Eligibility",
+  "text": "Legal Eligibility refers to having the legal capacity to act as an entity as evidenced by permits, licenses, and/or registrations required by law to engage in the business of manufacturing, distributing, or delivering the Goods, Infrastructure Projects, or Consulting Services being procured;",
+  "topics": [
+   "eligibility",
+   "license",
+   "definition"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "636b1d1e68f4"
+ },
+ {
+  "id": "IRR-5-bb",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "5(bb)",
+  "title": "Definition: Technical Eligibility",
+  "text": "Technical Eligibility refers to having the experience or expertise to undertake the services, manufacturing, distribution, or delivery of the Goods, Infrastructure Projects, and Consulting Services being procured;",
+  "topics": [
+   "eligibility",
+   "experience",
+   "definition"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "4927025f759b"
+ },
+ {
+  "id": "IRR-5-l",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "5(l)",
+  "title": "Definition: Financial Eligibility",
+  "text": "Financial Eligibility refers to having the financial capacity to manufacture, distribute, or deliver the Goods, Infrastructure Projects, and Consulting Services being procured;",
+  "topics": [
+   "eligibility",
+   "financial",
+   "definition"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "177c0e15fa68"
+ },
+ {
+  "id": "IRR-7.5.1.1",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "7.5.1.1",
+  "title": "Limits on subcontracting",
+  "text": "The subcontracted portion of the contract shall be subject to the approval of the HoPE and the following conditions: a) The subcontracted portion shall not exceed twenty percent (20%) for Goods, and fifty percent (50%) for Infrastructure Projects, or a different percentage on a per project basis as approved by the GPPB. [...] b) The subcontracted portion shall be limited to components that are not deemed \"significant or material\" to the project as determined by the Procuring Entity;",
+  "topics": [
+   "subcontracting",
+   "limit",
+   "percentage"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "7708829e1951"
+ },
+ {
+  "id": "IRR-7.5.3",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "7.5.3",
+  "title": "Eligibility of subcontractors",
+  "text": "Subcontractors must meet the eligibility criteria and shall submit the same eligibility documents as the general contractor. Failure of a subcontractor to meet the eligibility criteria does not affect the eligibility of the general contractor for the procurement project. In such case, the portion intended to be subcontracted to the ineligible subcontractor shall be assumed by the general contractor;",
+  "topics": [
+   "subcontracting",
+   "eligibility"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "53a7badbd5bb"
+ },
+ {
+  "id": "IRR-7.5.6",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "7.5.6",
+  "title": "Experience credit for subcontracted work",
+  "text": "For the purpose of post-qualification in accordance with Section 63 of this IRR, the value of the entire completed and accepted project, including the subcontracted portion, shall be credited as experience of the general contractor. In the case of the subcontractor, the following rules shall apply: 7.5.6.1 The subcontractor shall get credit for one hundred percent (100%) of the value of the subcontracted portion of the project performed; [...]",
+  "topics": [
+   "subcontracting",
+   "experience",
+   "track record"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "1c5c9656698c"
+ },
+ {
+  "id": "IRR-8.1",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "8.1",
+  "title": "Detailed engineering before award",
+  "text": "With the exception of an Infrastructure Project under a design-and-build scheme, no bidding and award of contract for Infrastructure Projects shall be made unless the detailed engineering investigations, surveys, and designs for the project which shall consider among others, the impact on the environment, have been sufficiently carried out and duly approved [...] and the acquisition of the required right-of-way for the project pursuant to RA No. 10752 has been accomplished.",
+  "topics": [
+   "detailed engineering",
+   "right-of-way",
+   "planning"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "b2067b39dfaa"
+ },
+ {
+  "id": "RA-26",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "26",
+  "title": "Modes of procurement",
+  "text": "The Procuring Entity shall adopt any of the following modes of procurement consistent with the fit-for-purpose procurement approach: (a) Competitive Bidding; (b) Limited Source Bidding; (c) Competitive Dialogue; (d) Unsolicited Offer with Bid Matching; (e) Direct Contracting; (f) Direct Acquisition; (g) Repeat Order; (h) Small Value Procurement; (i) Negotiated Procurement; (j) Direct Sales; and (k) Direct Procurement for Science, Technology and Innovation.",
+  "topics": [
+   "modes",
+   "competitive bidding"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "dbf5c20f6900"
+ },
+ {
+  "id": "RA-27",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "27",
+  "title": "Competitive bidding",
+  "text": "A mode of procurement which is open to participation by any eligible bidder and which consists of the following processes: (a) Publication; (b) Pre-bid conference; (c) Eligibility screening of prospective bidders; (d) Receipt and opening of bids (e) Evaluation of bids; (f) Post-qualification; and (g) Award of contract.",
+  "topics": [
+   "competitive bidding",
+   "process",
+   "steps"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "9ded776169c9"
+ },
+ {
+  "id": "RA-50",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "50",
+  "title": "Contents of the Invitation to Bid",
+  "text": "The Invitation to Bid shall contain, among others: (a) A brief description of the subject matter of the Procurement; [...] (c) For the procurement of Goods and Infrastructure Projects, whether the contract will be awarded to the LCRB or the MEARB; [...] (e) The date, time, and place of the deadline for the submission and receipt of the eligibility requirements, the pre-bid conference, if any, the submission and receipt of bids, and the opening of bids; (f) The ABC to be bid; (g) The source of funds; (h) The period of availability of the Bidding Documents, and the place where these may be secured; (i) The contract duration; [...]",
+  "topics": [
+   "invitation to bid",
+   "publication",
+   "deadline"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "15d6a348fb44"
+ },
+ {
+  "id": "IRR-51.5.1",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "51.5.1",
+  "title": "Requests for clarification",
+  "text": "Requests for clarification(s) on any part of the Bidding Documents or for an interpretation must be in writing and submitted to the BAC of the Procuring Entity concerned at least ten (10) calendar days before the deadline set for the submission and receipt of bids. The BAC shall respond to the said request by issuing a Bid Bulletin, duly signed by the BAC Chairperson, to be made available to all those who have properly secured the Bidding Documents, at least seven (7) calendar days before the deadline for the submission and receipt of bids.",
+  "topics": [
+   "clarification",
+   "bid bulletin",
+   "deadline"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "a9c6fc08a51a"
+ },
+ {
+  "id": "RA-51",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "51",
+  "title": "Pre-bid conference",
+  "text": "At least one (1) pre-bid conference shall be conducted for each procurement, unless otherwise provided in this IRR. [...] The pre-bid conference(s) shall be held at least twelve (12) calendar days before the deadline for receipt of bids to allow prospective bidders to adequately prepare their bids, which shall be specified in the IRR.",
+  "topics": [
+   "pre-bid conference",
+   "deadline"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "a9f5ad64ab85"
+ },
+ {
+  "id": "IRR-52.1",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.1",
+  "title": "Eligibility documents",
+  "text": "For purposes of determining the eligibility of bidders using the criteria stated in Section 52.4 of this IRR, the prospective bidder shall submit its valid and updated PhilGEPS Certificate of Registration (Platinum Membership) pursuant to the requirements provided in Section 20 of this IRR. To ensure that the prospective bidder is technically and financially capable to undertake the procurement project, the BAC shall also require the submission of the following documents using the forms prescribed in the Bidding Documents: a) Statement of the bidder of all its ongoing government and private contracts, including contracts awarded but not yet started, if any, whether similar or not similar in nature and complexity to the procurement project; b) For Goods and Infrastructure Projects, Statement of the bidders SLCC similar to the procurement project [...]; c) For Goods and Infrastructure Projects, the bidders computation of NFCC. [...]",
+  "topics": [
+   "eligibility",
+   "documents",
+   "philgeps",
+   "platinum",
+   "ongoing contracts",
+   "slcc",
+   "nfcc"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "2ec2df14f51a"
+ },
+ {
+  "id": "IRR-52.2-b",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.2(b)",
+  "title": "Joint ventures for infrastructure",
+  "text": "For Infrastructure Projects, JV bidders shall submit a JVA in accordance with RA No. 4566 or the \"Contractors' License Law\" and its IRR. Each partner of the joint venture shall submit their respective PhilGEPS Certificates of Registration in accordance with Section 20.2.9.1 of this IRR. The submission of technical and financial eligibility documents by any of the joint venture partners constitutes compliance; Provided, That the partner responsible to submit the NFCC shall likewise submit the Statement of all of its ongoing contracts.",
+  "topics": [
+   "joint venture",
+   "jva",
+   "eligibility"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "359dcf4846c7"
+ },
+ {
+  "id": "IRR-52.4.2.1",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.4.2.1",
+  "title": "Who may bid for infrastructure projects",
+  "text": "The following persons or entities shall be allowed to participate in the bidding for Infrastructure Projects: a) Duly licensed Filipino citizens or sole proprietorships; b) Partnerships duly organized under the laws of the Philippines and of which at least sixty percent (60%) of the interest belongs to citizens of the Philippines; c) Corporations duly organized under the laws of the Philippines, and of which at least sixty percent (60%) of the outstanding capital stock belongs to citizens of the Philippines; d) Cooperatives duly organized under the laws of the Philippines; or e) Persons or entities forming themselves into a joint venture [...] Filipino ownership or interest of the joint venture concerned shall be at least sixty percent (60%) [...]",
+  "topics": [
+   "eligibility",
+   "nationality",
+   "filipino ownership",
+   "joint venture"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "721d49e19e9e"
+ },
+ {
+  "id": "IRR-52.4.2.2",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.4.2.2",
+  "title": "Foreign bidders for infrastructure",
+  "text": "Foreign bidders may be eligible to participate in the procurement of Infrastructure Projects when provided for under any treaty or international or executive agreement as provided in Section 4 of the Act and this IRR.",
+  "topics": [
+   "foreign bidders",
+   "eligibility"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "d65e461b3d4b"
+ },
+ {
+  "id": "IRR-52.4.2.3",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.4.2.3",
+  "title": "PCAB contractor licence",
+  "text": "In accordance with RA No. 4566 or the \"Contractors' License Law\" as amended by RA No. 11711 [...], the persons or entities enumerated in Section 52 of this IRR may participate in the procurement of Infrastructure Projects if it has been issued a license by the PCAB to engage or act as a contractor.",
+  "topics": [
+   "pcab",
+   "license",
+   "licence",
+   "eligibility"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "63efe5868994"
+ },
+ {
+  "id": "IRR-52.4.2.4",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.4.2.4",
+  "title": "Single Largest Completed Contract (SLCC), 50% rule",
+  "text": "The bidder must have completed an SLCC that is similar to the procurement project to be bid, and whose value, adjusted to current prices using the PSA consumer price indices, must be at least fifty percent (50%) of the ABC to be bid; Provided, That any change to the fifty percent (50%) requirement may be allowed, subject to the recommendation of the Procuring Entity, which shall be submitted to the GPPB for consideration; Provided, further, That contractors under Small A and Small B categories without similar experience on the procurement project to be bid may be allowed to bid if the cost of such contract is not more than the Allowable Range of Contract Cost of their registration based on the guidelines as prescribed by the PCAB. [...] Moreover, a contract shall be considered similar to the procurement project if it has the same major categories of work. The Procuring Entity may clarify in the Bidding Documents what is regarded as major categories of work [...]",
+  "topics": [
+   "slcc",
+   "single largest completed contract",
+   "similar contract",
+   "50%",
+   "experience",
+   "small a",
+   "small b"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "f140a184d274"
+ },
+ {
+  "id": "IRR-52.4.2.5",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.4.2.5",
+  "title": "Proof of the SLCC",
+  "text": "The SLCC shall be supported by an Owners Certificate of Final Acceptance issued by the project owner other than the contractor, or a final rating of at least Satisfactory in the CPES, or a similar performance and monitoring system. In the case of contracts with the private sector, an equivalent document shall be submitted.",
+  "topics": [
+   "slcc",
+   "certificate of final acceptance",
+   "cpes",
+   "proof"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "3494abb4bef5"
+ },
+ {
+  "id": "IRR-52.4.2.6",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.4.2.6",
+  "title": "Net Financial Contracting Capacity (NFCC)",
+  "text": "The computation of a bidders NFCC must be at least equal to the ABC to be bid, calculated as follows: NFCC = [(Current assets minus current liabilities) (15)] minus the value of all outstanding or uncompleted portions of the projects under ongoing contracts, including awarded contracts yet to be started, coinciding with the procurement project to be bid; Provided, That a different formula may be adopted subject to the recommendation of the Procuring Entity, which shall be submitted to the GPPB for consideration. The value of the domestic bidders current assets and current liabilities shall be based on the latest AFS submitted to the BIR. [...]",
+  "topics": [
+   "nfcc",
+   "financial capacity",
+   "formula",
+   "current assets",
+   "ongoing contracts"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "60f075064951"
+ },
+ {
+  "id": "IRR-52.6",
+  "document": "Implementing Rules and Regulations of RA 12009",
+  "short": "IRR of RA 12009",
+  "document_date": "2025-02-10",
+  "url": "https://www.lawphil.net/statutes/repacts/ra2025/irr_12009_2025.html",
+  "section": "52.6",
+  "title": "Reassessment and misrepresentation",
+  "text": "The Procuring Entity can reassess a bidders qualifications at any stage of the procurement process if there are reasonable grounds to believe that a misrepresentation has been made by the said bidder or if there has been a change in the bidders capability to undertake the project from the time it submitted its eligibility requirements. If any false information or changes affecting eligibility are found, the bidder shall be disqualified from obtaining an award or implementing the contract, as the case may be, subject to the applicable rules under this IRR.",
+  "topics": [
+   "misrepresentation",
+   "disqualification",
+   "reassessment"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "d9c54086cfe1"
+ },
+ {
+  "id": "RA-54",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "54",
+  "title": "Late bids",
+  "text": "A bid shall have two (2) components, namely the technical and financial components, which shall be in separate sealed envelopes, and which shall be submitted simultaneously. [...] Bids submitted after the deadline shall not be accepted.",
+  "topics": [
+   "submission",
+   "deadline",
+   "late bid",
+   "envelopes"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "27d0aa0e953e"
+ },
+ {
+  "id": "RA-56",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "56",
+  "title": "Bid security",
+  "text": "All Bids under modes of procurement to be determined in the IRR shall be accompanied by a Bid security, which shall serve as a guarantee that, after receipt of the Notice of Award, the winning bidder shall enter into contract with the Procuring Entity within the stipulated time and furnish the required performance security. The specific amounts and allowable forms of the Bid security shall be prescribed in the IRR [...]",
+  "topics": [
+   "bid security",
+   "guarantee"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "4f2986ebe108"
+ },
+ {
+  "id": "RA-59",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "59",
+  "title": "Preliminary examination of bids",
+  "text": "Prior to Bid evaluation, the BAC shall first examine the technical components of the bids using \"pass/fail\" criteria to determine whether all required documents are present. Only bids that are determined to contain all the bid requirements of the technical component shall be considered for opening and evaluation of their financial component.",
+  "topics": [
+   "pass/fail",
+   "evaluation",
+   "technical"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "ca0190f61e06"
+ },
+ {
+  "id": "RA-60",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "60",
+  "title": "Ceiling for bid prices",
+  "text": "The ABC shall be the upper limit or ceiling for the Bid prices. Bid prices that exceed this ceiling shall be disqualified outright from further participating in the bidding. There shall be no lower limit to the amount of the award.",
+  "topics": [
+   "ceiling",
+   "abc",
+   "price",
+   "disqualification"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "03842640c228"
+ },
+ {
+  "id": "RA-61",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "61",
+  "title": "Bid evaluation",
+  "text": "[...] For contracts to be awarded to the LCRB, the bids that passed the preliminary examination shall be ranked from lowest to highest in terms of their corresponding calculated prices. The bid with the lowest calculated price shall be referred to as the Lowest Calculated Bid (LCB). For contracts to be awarded to the MEARB, the BAC shall evaluate the bid using a predetermined quality-price ratio. [...] The price proposal shall be given a minimum weight of fifteen percent (15%) up to a maximum of forty percent (40%). The entire evaluation process for the procurement of Goods and Infrastructure Projects shall be completed within seven (7) calendar days from the deadline for receipt of proposals.",
+  "topics": [
+   "evaluation",
+   "lowest calculated bid",
+   "mearb",
+   "quality-price"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "489989cbf33d"
+ },
+ {
+  "id": "RA-63",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "63",
+  "title": "Post-qualification",
+  "text": "Post-qualification is the stage where the bidder with the LCB, or the MEAB, in the case of Goods and Infrastructure Projects, or the HRB, in the case of Consulting Services, undergoes verification and validation whether it has passed all the requirements and conditions as specified in the Bidding Documents. [...] The post-qualification process shall be completed in not more than twelve (12) calendar days from the determination of the LCB/HRB/MEAB. In exceptional cases, the post-qualification period may be extended by the HoPE.",
+  "topics": [
+   "post-qualification",
+   "verification"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "e7e2497a69a0"
+ },
+ {
+  "id": "RA-81",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "81",
+  "title": "Disclosure of relations",
+  "text": "[...] all Bidding Documents shall be accompanied by a sworn affidavit of the bidder that he or she, any partner, member of the board, or officer of the juridical entity is not related to the HoPE; the members of the BAC, the TWG, and the BAC Secretariat, the head of the Project Management Office or the end-user unit or implementing unit, and the project consultants of the Procuring Entity, or of the procurement agent, whichever is applicable, by consanguinity or affinity up to the third civil degree. In order to determine the ultimate beneficiary and prevent collusion, the ultimate beneficial ownership of an entity shall be disclosed by the bidder. Failure to comply with the aforementioned provision shall be a ground for the automatic disqualification of the bid in consonance with Section 59 of this Act. [...]",
+  "topics": [
+   "disclosure",
+   "relatives",
+   "third civil degree",
+   "affidavit",
+   "conflict of interest"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "a190bd0b11b3"
+ },
+ {
+  "id": "RA-82",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "82",
+  "title": "Declaration of beneficial ownership",
+  "text": "[...] The beneficial ownership information of the suppliers, manufacturers, distributors, contractors, or consultants shall be a requirement to participate in government procurement. The GPPB shall maintain an online registry of beneficial ownership information of bidders established for government procurement which shall be accessible to the public.",
+  "topics": [
+   "beneficial ownership",
+   "registry",
+   "disclosure"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "5ed4c587cd9d"
+ },
+ {
+  "id": "RA-98",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "98",
+  "title": "Administrative liability of private entities",
+  "text": "Without prejudice to criminal and civil liabilities under applicable laws [...], administrative liability attaches to private entities, such as suppliers, contractors or consultants that are subject to any of the following penalties: (a) Any appropriate corrective measure [...]; (b) Suspension shall be imposed for offenses committed under Section 99 of this Act. The entity is prohibited from participating in any procurement of the Procuring Entity concerned for a given period; or (c) Blacklisting shall be imposed in case offenses occur under Sections 100 and 101 of this Act. The entity shall be disqualified from participating in all government procurements for a given period or perpetually, as the case may be.",
+  "topics": [
+   "blacklisting",
+   "suspension",
+   "penalty"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "649228b5ebd1"
+ },
+ {
+  "id": "RA-99",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "99",
+  "title": "Grounds for suspension",
+  "text": "The HoPE, subject to the authority delegated to the BAC, if any, shall impose the penalty of suspension for one (1) year for the first offense, and suspension of two (2) years for the second offense, for any of the following offenses: (a) Refusing or failing to post the required performance security within the prescribed time; (b) Withdrawing a bid, or refusing to accept an award, or refusing or failing to enter into contract with the Procuring Entity without justifiable cause [...]; (h) Rendering poor performance by the winning bidder or unsatisfactory quality and/or progress of work. [...] (1) Negative slippage of fifteen percent (15%) and above within the critical path of the project due entirely to the fault or negligence of the winning bidder; [...]",
+  "topics": [
+   "suspension",
+   "slippage",
+   "performance",
+   "penalty"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "9ec346c07fa2"
+ },
+ {
+  "id": "RA-100",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "100",
+  "title": "Grounds for blacklisting",
+  "text": "The HoPE may impose the penalty of blacklisting consisting of one (1) year prohibition for the first offense, or two (2) years prohibition for the second offense for any of the following offenses: (a) Committing three (3) or more of any of the acts imposed with suspension [...]; (d) Using the name of another for purposes of participating in any procurement activity; (e) Submitting eligibility requirements and bids containing false information or falsified documents [...]; (f) Maliciously submitting different bids through two (2) or more persons, corporations, partnerships, or any other business entity in which it has interest, to create the appearance of competition that does not in fact exist so as to be declared as the winning bidder; (g) Submission of beneficial ownership information containing false entries; [...] (n) Assigning or subcontracting the contract or any part thereof or substituting key personnel named in the proposal without prior written approval by the Procuring Entity; [...]",
+  "topics": [
+   "blacklisting",
+   "offenses",
+   "collusion",
+   "penalty",
+   "duration"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "a4a375b046fe"
+ },
+ {
+  "id": "RA-101",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "101",
+  "title": "Perpetual disqualification",
+  "text": "The HoPE shall impose blacklisting with perpetual disqualification based on any of the following grounds: (a) Committing a third offense imposed with blacklisting under this Act by the same Procuring Entity, or a combination of three (3) violations imposed with blacklisting by the Procuring Entity and other Procuring Entities, as posted on the GPPB portal; or (b) Failing to comply with the provision on warranty that requires to repair any noted defect or damage to the Infrastructure Project due to the use of materials of inferior quality within ninety (90) calendar days from the issuance of the order by the HoPE to undertake such repairs. [...]",
+  "topics": [
+   "blacklisting",
+   "perpetual",
+   "warranty"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "c3f86cc345d1"
+ },
+ {
+  "id": "RA-103",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "103",
+  "title": "Status of a suspended or blacklisted bidder",
+  "text": "Before the issuance of a blacklisting order, the erring bidder may participate in the procurement of any government project except in the Procuring Entities where it is suspended: Provided, That if the blacklisting order is issued prior to the date of the Notice of Award, the blacklisted person shall not be qualified for ward and such contract shall be awarded to another bidder. It is the responsibility of the Procuring Entity to upload to the portal of the GPPB the corrective measure, suspension, or blacklisting order, as the case may be, within seven (7) calendar days after its respective issuance.",
+  "topics": [
+   "blacklisting",
+   "suspension",
+   "award",
+   "gppb portal"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "dd05ee29d751"
+ },
+ {
+  "id": "RA-104",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "104",
+  "title": "Who can start blacklisting proceedings",
+  "text": "The BAC or the HoPE may, motu proprio, commence the administrative proceedings for corrective measures, suspension or blacklisting, at any stage of the procurement or contract implementation, upon prima facie determination that a bidder or prospective bidder has committed any of the grounds provided in Section 99, 100, and 101 of this Act. Any bidder or prospective bidder may also initiate the suspension and blacklisting proceedings.",
+  "topics": [
+   "blacklisting",
+   "proceedings"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "b6881ea045d4"
+ },
+ {
+  "id": "RA-105",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "105",
+  "title": "Extent of sanctions: affiliates and beneficial owners",
+  "text": "The penalties of suspension and blacklisting shall be applied against (1) any entity in which the suspended or blacklisted person has a controlling interest; and (b) any beneficial owner of the suspended or blacklisted person.",
+  "topics": [
+   "blacklisting",
+   "affiliates",
+   "controlling interest",
+   "beneficial ownership",
+   "partner"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "2aa733cd651d"
+ },
+ {
+  "id": "RA-113",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "113",
+  "title": "Transition from RA 9184",
+  "text": "Prior to the effectivity of the IRR of this Act, the provisions of Republic Act No. 9184 and its IRR shall remain in force and effect in order to ensure the continued implementation of programs, activities, and projects. The GPPB and all HoPE, Procuring Entities and the BACs affected by this Act shall be given a three (3)-year transitory period from the approval of the standard forms for procurement, to fully comply with the requirements of this Act.",
+  "topics": [
+   "transition",
+   "ra 9184",
+   "effectivity"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "640040358204"
+ },
+ {
+  "id": "RA-115",
+  "document": "Republic Act No. 12009 (New Government Procurement Act)",
+  "short": "RA 12009",
+  "document_date": "2024-07-20",
+  "url": "https://lawphil.net/statutes/repacts/ra2024/ra_12009_2024.html",
+  "section": "115",
+  "title": "Repeal of RA 9184",
+  "text": "Republic Act No. 9184 otherwise known as the \"Government Procurement Reform Act\" and Commonwealth Act No. 138 are hereby repealed. [...]",
+  "topics": [
+   "repeal",
+   "ra 9184"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "8bc5791dbf14"
+ },
+ {
+  "id": "RA3019-5",
+  "document": "Republic Act No. 3019 (Anti-Graft and Corrupt Practices Act)",
+  "short": "RA 3019",
+  "document_date": "1960-08-17",
+  "url": "https://lawphil.net/statutes/repacts/ra1960/ra_3019_1960.html",
+  "section": "5",
+  "title": "Relatives of the highest officials may not intervene in government contracts",
+  "text": "It shall be unlawful for the spouse or for any relative, by consanguinity or affinity, within the third civil degree, of the President of the Philippines, the Vice-President of the Philippines, the President of the Senate, or the Speaker of the House of Representatives, to intervene, directly or indirectly, in any business, transaction, contract or application with the Government: Provided, That this section shall not apply to any person who, prior to the assumption of office of any of the above officials to whom he is related, has been already dealing with the Government along the same line of business, nor to any transaction, contract or application already existing or pending at the time of such assumption of public office [...]",
+  "topics": [
+   "politicians",
+   "relatives",
+   "president",
+   "speaker",
+   "third civil degree",
+   "political connection",
+   "family"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "96d34967da9f"
+ },
+ {
+  "id": "RA3019-3-h",
+  "document": "Republic Act No. 3019 (Anti-Graft and Corrupt Practices Act)",
+  "short": "RA 3019",
+  "document_date": "1960-08-17",
+  "url": "https://lawphil.net/statutes/repacts/ra1960/ra_3019_1960.html",
+  "section": "3(h)",
+  "title": "Officials with a financial interest in a contract they act on",
+  "text": "Director or indirectly having financing or pecuniary interest in any business, contract or transaction in connection with which he intervenes or takes part in his official capacity, or in which he is prohibited by the Constitution or by any law from having any interest.",
+  "topics": [
+   "public officer",
+   "financial interest",
+   "conflict of interest",
+   "politicians"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "70187bd24fd1"
+ },
+ {
+  "id": "CONST-VI-14",
+  "document": "1987 Constitution of the Republic of the Philippines",
+  "short": "1987 Constitution",
+  "document_date": "1987-02-02",
+  "url": "https://lawphil.net/consti/cons1987.html",
+  "section": "VI-14",
+  "title": "Members of Congress may not have a financial interest in government contracts",
+  "text": "[...] Neither shall he, directly or indirectly, be interested financially in any contract with, or in any franchise or special privilege granted by the Government, or any subdivision, agency, or instrumentality thereof, including any government-owned or controlled corporation, or its subsidiary, during his term of office. [...] (The clause applies to a Senator or Member of the House of Representatives.)",
+  "topics": [
+   "senator",
+   "congressman",
+   "representative",
+   "politicians",
+   "financial interest",
+   "owner",
+   "contract"
+  ],
+  "retrieved": "2026-12-27",
+  "jurisdiction": "PH",
+  "sha": "a94b5dae3830"
+ }
+]

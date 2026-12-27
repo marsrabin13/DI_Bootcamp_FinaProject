@@ -1,0 +1,18 @@
+[
+ {"q": "What is the NFCC formula?", "ids": ["IRR-52.4.2.6"]},
+ {"q": "Who may join a competitive bidding?", "ids": ["RA-27", "IRR-52.4.2.1"]},
+ {"q": "Can a foreign company bid?", "ids": ["IRR-52.4.2.2"]},
+ {"q": "How do I prove my completed contract was accepted?", "ids": ["IRR-52.4.2.5"]},
+ {"q": "Who can start a blacklisting case?", "ids": ["RA-104"]},
+ {"q": "What must the invitation to bid contain?", "ids": ["RA-50"]},
+ {"q": "How do I register a trademark?", "ids": []},
+ {"q": "What is the minimum wage in Cebu?", "ids": []},
+ {"q": "Who won the basketball final?", "ids": []},
+ {"q": "How much is a business class flight to Manila?", "ids": []},
+ {"q": "How long does blacklisting last?", "ids": ["RA-100", "RA-101"]},
+ {"q": "Can two companies bid together?", "ids": ["IRR-52.2-b"]},
+ {"q": "What is the ceiling price?", "ids": ["RA-60"]},
+ {"q": "How do I bake bread?", "ids": []},
+ {"q": "What is the penalty for speeding?", "ids": []},
+ {"q": "How long is the San Juanico bridge?", "ids": []}
+]

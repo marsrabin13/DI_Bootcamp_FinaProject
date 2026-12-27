@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#1F5FA8"
+backgroundColor = "#F5F9FE"
+secondaryBackgroundColor = "#E1EDF9"
+textColor = "#1E3A5F"
+borderColor = "#B9D1EA"
+linkColor = "#1F5FA8"
+[client]
+toolbarMode = "viewer"
+[browser]
+gatherUsageStats = false
+[server]
+headless = true

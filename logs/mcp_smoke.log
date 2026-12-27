@@ -1,0 +1,11 @@
+connected to bidscope-ai
+8 tools: screen_bidders, search_contracts, get_contract, assess_bid, find_partners, screen_company, check_official_name, search_regulations
+assess_bid 25HG0006 -> DO_NOT_PURSUE
+same data as POST /v1/assessments/bid: True
+screen_bidders 25HG0006, fictional bidders -> 2 qualified, 6 need review, 3 not qualified
+same data as POST /v1/screening/bidders: True
+screen_company Habagat Builders (FICTIONAL) -> DOCUMENTED_RELATIONSHIP_REVIEW
+check_official_name Juan Dela Cruz -> No elected official on the list has this first and last name. The list uses ballot names, so a person can be missed.
+check_official_name with a surname only -> error True Give a first and a last name. A surname alone is never matched.
+search_regulations VAT question -> Not in my sources.
+get_contract with an unknown ID -> error True Contract 99ZZ9999 is not in the Region VII file.

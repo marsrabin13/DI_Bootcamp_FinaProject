@@ -1,0 +1,6 @@
+**
+!requirements.txt
+!src
+!data/runtime
+!models/runtime
+**/__pycache__

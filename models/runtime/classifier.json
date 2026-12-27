@@ -1,0 +1,28 @@
+{
+ "labels": [
+  "ROAD",
+  "BRIDGE",
+  "DRAINAGE",
+  "FLOOD_CONTROL",
+  "BUILDING",
+  "OTHER"
+ ],
+ "max_len": 112,
+ "temperature": 1.55,
+ "abstain_threshold": 0.55,
+ "base_model": "all-MiniLM-L6-v2 (Apache-2.0)",
+ "onnx_check": {
+  "items": 360,
+  "fp32": {
+   "same_answer": 360,
+   "max_confidence_gap": 0.0,
+   "size_mb": 90.4
+  },
+  "int8": {
+   "same_answer": 358,
+   "max_confidence_gap": 0.2807,
+   "size_mb": 23.0
+  },
+  "encoder_int8_min_cosine_with_torch": 0.9917
+ }
+}

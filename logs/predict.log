@@ -1,0 +1,9 @@
+int8 and torch agree on 10973 of 10990
+uncertain 57 differs from frozen 267
+25HA0014 {'keyword': 'ROAD', 'tfidf_lr': 'ROAD', 'frozen_minilm_lr': 'ROAD', 'finetuned_minilm': 'ROAD'} 0.995
+25HF0005 {'keyword': 'OTHER', 'tfidf_lr': 'ROAD', 'frozen_minilm_lr': 'ROAD', 'finetuned_minilm': 'ROAD'} 0.988
+25HG0006 {'keyword': 'BRIDGE', 'tfidf_lr': 'ROAD', 'frozen_minilm_lr': 'ROAD', 'finetuned_minilm': 'ROAD'} 0.993
+24HD0117 {'keyword': 'BRIDGE', 'tfidf_lr': 'ROAD', 'frozen_minilm_lr': 'ROAD', 'finetuned_minilm': 'DRAINAGE'} 0.989
+25HH0058 {'keyword': 'FLOOD_CONTROL', 'tfidf_lr': 'FLOOD_CONTROL', 'frozen_minilm_lr': 'FLOOD_CONTROL', 'finetuned_minilm': 'DRAINAGE'} 0.987
+25HN0167 {'keyword': 'FLOOD_CONTROL', 'tfidf_lr': 'DRAINAGE', 'frozen_minilm_lr': 'FLOOD_CONTROL', 'finetuned_minilm': 'DRAINAGE'} 0.988
+24HC0089 {'keyword': 'FLOOD_CONTROL', 'tfidf_lr': 'FLOOD_CONTROL', 'frozen_minilm_lr': 'FLOOD_CONTROL', 'finetuned_minilm': 'FLOOD_CONTROL'} 0.983

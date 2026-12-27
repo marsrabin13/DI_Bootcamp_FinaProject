@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.streamlit/secrets.toml
+.env
+# downloaded or rebuilt by the scripts
+data/raw/
+data/processed/contracts_clean.csv.gz
+models/base/
+logs/notebooks.log

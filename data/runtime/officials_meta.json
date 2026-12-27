@@ -1,0 +1,24 @@
+{
+ "rows": 17858,
+ "by_office": {
+  "Councilor": 13386,
+  "Mayor": 1637,
+  "Vice Mayor": 1637,
+  "Provincial Board Member": 756,
+  "Member, House of Representatives": 252,
+  "Governor": 82,
+  "Vice Governor": 82,
+  "Senator": 24,
+  "Vice President": 1,
+  "President": 1
+ },
+ "years": [
+  2022,
+  2025
+ ],
+ "source": "github.com/bettergovph/officials-network-graph",
+ "commit": "b87e8fd",
+ "licence": "ODbL v1.0",
+ "attribution": "Leung, R. et al. (2026), OpenHalalan: The Philippine National and Local Election Dataset, Zenodo, https://doi.org/10.5281/zenodo.17783099, ODbL v1.0, via BetterGov.ph. Derived from COMELEC results.",
+ "covers": "Winners of the 2025 local and House district elections, senators elected in 2022 and 2025, and the President and Vice President elected in 2022. No party-list members and no appointed officials."
+}

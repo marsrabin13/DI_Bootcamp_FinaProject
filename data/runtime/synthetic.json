@@ -1,0 +1,447 @@
+{
+ "notice": "FICTIONAL. Every company, person, licence, figure, ownership link and blacklist entry in this file was invented for the demo. Firms with similar names may exist; none of this is about them.",
+ "register_name": "Fictional demo blacklist register (not a government source)",
+ "companies": [
+  {
+   "id": "SYN-CO-01",
+   "name": "Sinag Roadworks",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 100000000,
+   "philgeps_valid_until": "2027-08-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 32000000,
+    "DRAINAGE": 6500000
+   },
+   "current_assets": 14000000,
+   "current_liabilities": 6000000,
+   "uncompleted_work": 20000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-02",
+   "name": "Habagat Builders",
+   "fictional": true,
+   "work_types": [
+    "ROAD"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 20000000,
+   "preferred_max": 150000000,
+   "philgeps_valid_until": "2027-05-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 55000000
+   },
+   "current_assets": 18000000,
+   "current_liabilities": 7000000,
+   "uncompleted_work": 30000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-03",
+   "name": "Kalasag Infra",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "BRIDGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 20000000,
+   "preferred_max": 200000000,
+   "philgeps_valid_until": "2027-03-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 80000000,
+    "BRIDGE": 40000000
+   },
+   "current_assets": 25000000,
+   "current_liabilities": 9000000,
+   "uncompleted_work": 40000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-04",
+   "name": "Kalasag Trading",
+   "fictional": true,
+   "work_types": [
+    "BUILDING"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 1000000,
+   "preferred_max": 20000000,
+   "philgeps_valid_until": null,
+   "pcab_valid_until": null,
+   "largest_completed": {},
+   "current_assets": null,
+   "current_liabilities": null,
+   "uncompleted_work": null,
+   "disclosures_filed": null
+  },
+  {
+   "id": "SYN-CO-05",
+   "name": "Tanglaw Civil Works",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 120000000,
+   "philgeps_valid_until": "2027-09-30",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 52000000,
+    "DRAINAGE": 21000000
+   },
+   "current_assets": 16000000,
+   "current_liabilities": 6000000,
+   "uncompleted_work": 25000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-06",
+   "name": "Hiraya Builders",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 150000000,
+   "philgeps_valid_until": "2027-08-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 58000000,
+    "DRAINAGE": 23200000.0
+   },
+   "current_assets": 17000000,
+   "current_liabilities": 6000000,
+   "uncompleted_work": 20000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-07",
+   "name": "Marilag Civil Works",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 150000000,
+   "philgeps_valid_until": "2027-08-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 61000000,
+    "DRAINAGE": 24400000.0
+   },
+   "current_assets": 19000000,
+   "current_liabilities": 8000000,
+   "uncompleted_work": 35000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-08",
+   "name": "Siklab Construction",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 150000000,
+   "philgeps_valid_until": "2027-08-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 66000000,
+    "DRAINAGE": 26400000.0
+   },
+   "current_assets": 20000000,
+   "current_liabilities": 7000000,
+   "uncompleted_work": 30000000,
+   "disclosures_filed": true,
+   "related_to_procuring_entity": true
+  },
+  {
+   "id": "SYN-CO-09",
+   "name": "Balanghai Roadworks",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 150000000,
+   "philgeps_valid_until": "2027-08-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 72000000,
+    "DRAINAGE": 28800000.0
+   },
+   "current_assets": 22000000,
+   "current_liabilities": 8000000,
+   "uncompleted_work": 45000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-10",
+   "name": "Daluyong Builders",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 150000000,
+   "philgeps_valid_until": "2027-08-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 64000000,
+    "DRAINAGE": 25600000.0
+   },
+   "current_assets": 21000000,
+   "current_liabilities": 8000000,
+   "uncompleted_work": 40000000,
+   "disclosures_filed": true
+  },
+  {
+   "id": "SYN-CO-11",
+   "name": "Talampas Civil Works",
+   "fictional": true,
+   "work_types": [
+    "ROAD",
+    "DRAINAGE"
+   ],
+   "regions": [
+    "Region VII"
+   ],
+   "preferred_min": 10000000,
+   "preferred_max": 150000000,
+   "philgeps_valid_until": "2027-08-31",
+   "pcab_valid_until": "2027-06-30",
+   "largest_completed": {
+    "ROAD": 57000000,
+    "DRAINAGE": 22800000.0
+   },
+   "current_assets": 18000000,
+   "current_liabilities": 6000000,
+   "uncompleted_work": 25000000,
+   "disclosures_filed": true
+  }
+ ],
+ "persons": [
+  {
+   "id": "SYN-P-A",
+   "name": "Person A",
+   "fictional": true
+  },
+  {
+   "id": "SYN-P-B",
+   "name": "Person B",
+   "fictional": true
+  },
+  {
+   "id": "SYN-P-C",
+   "name": "Person C",
+   "fictional": true
+  },
+  {
+   "id": "SYN-P-D",
+   "name": "Person D",
+   "fictional": true
+  },
+  {
+   "id": "SYN-P-E",
+   "name": "Person E",
+   "fictional": true
+  },
+  {
+   "id": "SYN-P-F",
+   "name": "Person F",
+   "fictional": true
+  },
+  {
+   "id": "SYN-P-G",
+   "name": "Person G",
+   "fictional": true
+  },
+  {
+   "id": "SYN-P-H",
+   "name": "Person H",
+   "fictional": true,
+   "holds_office": "Member, House of Representatives"
+  },
+  {
+   "id": "SYN-P-I",
+   "name": "Person I",
+   "fictional": true,
+   "relatives_in_office": [
+    {
+     "relationship": "sibling",
+     "office": "Governor",
+     "name": "Person J (FICTIONAL)"
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "id": "SYN-E-01",
+   "from": "SYN-P-A",
+   "to": "SYN-CO-02",
+   "relation": "beneficial owner of",
+   "share_pct": 60,
+   "date": "2026-03-15",
+   "source": "Fictional ownership declaration SYN-DOC-01"
+  },
+  {
+   "id": "SYN-E-02",
+   "from": "SYN-P-A",
+   "to": "SYN-CO-03",
+   "relation": "beneficial owner of",
+   "share_pct": 55,
+   "date": "2026-02-10",
+   "source": "Fictional ownership declaration SYN-DOC-02"
+  },
+  {
+   "id": "SYN-E-03",
+   "from": "SYN-P-B",
+   "to": "SYN-CO-01",
+   "relation": "beneficial owner of",
+   "share_pct": 100,
+   "date": "2026-01-20",
+   "source": "Fictional ownership declaration SYN-DOC-03"
+  },
+  {
+   "id": "SYN-E-04",
+   "from": "SYN-P-C",
+   "to": "SYN-CO-04",
+   "relation": "beneficial owner of",
+   "share_pct": 100,
+   "date": "2026-04-02",
+   "source": "Fictional ownership declaration SYN-DOC-04"
+  },
+  {
+   "id": "SYN-E-05",
+   "from": "SYN-P-D",
+   "to": "SYN-CO-05",
+   "relation": "beneficial owner of",
+   "share_pct": 75,
+   "date": "2026-05-11",
+   "source": "Fictional ownership declaration SYN-DOC-05"
+  },
+  {
+   "id": "SYN-E-06",
+   "from": "SYN-P-E",
+   "to": "SYN-CO-06",
+   "relation": "beneficial owner of",
+   "share_pct": 70,
+   "date": "2026-04-20",
+   "source": "Fictional ownership declaration SYN-DOC-06"
+  },
+  {
+   "id": "SYN-E-07",
+   "from": "SYN-P-E",
+   "to": "SYN-CO-07",
+   "relation": "beneficial owner of",
+   "share_pct": 65,
+   "date": "2026-05-06",
+   "source": "Fictional ownership declaration SYN-DOC-07"
+  },
+  {
+   "id": "SYN-E-08",
+   "from": "SYN-P-F",
+   "to": "SYN-CO-08",
+   "relation": "beneficial owner of",
+   "share_pct": 80,
+   "date": "2026-03-28",
+   "source": "Fictional ownership declaration SYN-DOC-08"
+  },
+  {
+   "id": "SYN-E-09",
+   "from": "SYN-P-G",
+   "to": "SYN-CO-09",
+   "relation": "beneficial owner of",
+   "share_pct": 100,
+   "date": "2026-02-25",
+   "source": "Fictional ownership declaration SYN-DOC-09"
+  },
+  {
+   "id": "SYN-E-10",
+   "from": "SYN-P-H",
+   "to": "SYN-CO-10",
+   "relation": "beneficial owner of",
+   "share_pct": 60,
+   "date": "2026-04-11",
+   "source": "Fictional ownership declaration SYN-DOC-10"
+  },
+  {
+   "id": "SYN-E-11",
+   "from": "SYN-P-I",
+   "to": "SYN-CO-11",
+   "relation": "beneficial owner of",
+   "share_pct": 75,
+   "date": "2026-05-19",
+   "source": "Fictional ownership declaration SYN-DOC-11"
+  }
+ ],
+ "blacklist": [
+  {
+   "id": "SYN-BL-01",
+   "company_id": "SYN-CO-03",
+   "from": "2026-09-01",
+   "to": "2027-08-31",
+   "source": "Fictional demo blacklist register",
+   "fictional": true
+  }
+ ],
+ "demo_screening": {
+  "contract_id": "25HG0006",
+  "bidders": [
+   "SYN-CO-01",
+   "SYN-CO-02",
+   "SYN-CO-03",
+   "SYN-CO-04",
+   "SYN-CO-05",
+   "SYN-CO-06",
+   "SYN-CO-07",
+   "SYN-CO-08",
+   "SYN-CO-09",
+   "SYN-CO-10",
+   "SYN-CO-11"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+"""Labels for the 720 train + 120 validation descriptions, written by one Claude pass that read every
+description (27 Dec 2026). "Claude-annotated labels": not expert labels and not keyword output.
+One letter per description, in the order of data/labels_trainval_blind.csv, ten per group."""
+from pathlib import Path
+import pandas as pd
+ROOT = Path(__file__).resolve().parent.parent
+CODE = {"R": "ROAD", "B": "BRIDGE", "D": "DRAINAGE", "F": "FLOOD_CONTROL", "H": "BUILDING", "O": "OTHER", "U": "UNCLEAR"}
+L = """
+OFHHRRDFFR RBDHFRHRDF HRFRHORORH RRDHFFORFH RHRDBRRDRO RBFRRRROOR FBFHDDRHHB HOBRRBHHRH DOHFBRFFRB RRRRRRBHHD
+FRRRHBDBOF FORRRRRRRR RRHRHHFFBH FHROOBFFOF RFFFFHBRRR RFHHDFRFDR HRFHHHDRFR RFRRFROHRR RRFFDRORDR FFRFHFFFRF
+DRDHRDDFOF RRRDRFFBFF RRROBRHRRR FRORRRHFBR HBRRRBRORH RRBFRRDRFR ORFFHRORRR BHRRRHRHDB BBHRODHRRH ROFFRHRDDF
+HDHHBHOHBR BRHRHFRFRR HHFBDROHRR ORHRRRRFFB HHFRRBROBO HDHRFROBBF RRHFDRHORB HFOFRRRDHB RBDFORRFRR RRHFFHDRHB
+BRDRHORDHF RODRRHOFOB FRRHRDBFFD HRROHHFRRH ORBFFHFFFO RFHRODBROF DHFFDHOFHR HRHFHDRHRF RRRURRFRHR OROFRRODHR
+BORRBRRHRH ORRHHRRRDR DHBDFHOHFH FHRHHFRROB BHRBBROOHR RRRRFODOOB HBRRRBORBD DHOFRRRRBB FOFBBRDORH RHHHHDFDRD
+ORDBRFORRR RDRHHFRRRR DFFRRRROUB BOOBBFDHRR RRHRHFBHDO RRFBHRFDBO RORRRHBHRR DDHRRRORFF DFOHBFHFHD RRHRRHFHOO
+RHRRBRRFBR FHODBHRRRR OHRBFBBHRO DBOHFRHHFO FFORROFHBB RRHDODOFRH RDRFRFBHOH RFRHDOFRRR OHDDFFHROR RFRBBORRRD
+HDHBOBOHRO FFBFFDRBDH BDOHORHOFF HODRDFDRRH
+""".split()
+assert all(len(g) == 10 for g in L), [g for g in L if len(g) != 10]
+s = "".join(L)
+d = pd.read_csv(ROOT / "data/labels_trainval_blind.csv")
+assert len(s) == len(d) == 840, len(s)
+d["label"] = [CODE[c] for c in s]
+d["annotator"] = "claude-pass-1"
+d[["n", "split", "contract_id", "description", "label", "annotator"]].to_csv(ROOT / "data/labels_trainval.csv", index=False)
+print(d.groupby("split").label.value_counts().unstack(0))

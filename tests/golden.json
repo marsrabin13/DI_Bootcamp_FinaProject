@@ -1,0 +1,3463 @@
+[
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HA0014",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "PURSUE",
+"break_even_abc": 64000000,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Needs a completed road contract of PHP 20,472,500.00; largest is PHP 32,000,000.00.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 40,945,000.00 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": []
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HA0014",
+"partner": "Tanglaw Civil Works",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 104000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Sinag Roadworks (FICTIONAL): Needs a completed road contract of PHP 20,472,500.00; largest is PHP 32,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 40,945,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HA0014",
+"partner": "Habagat Builders",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 110000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Sinag Roadworks (FICTIONAL): Needs a completed road contract of PHP 20,472,500.00; largest is PHP 32,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 40,945,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No record for this company, but it shares an owner with a company that has one in the fictional register. A person must review it.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R5",
+"Ask for ownership papers and get legal advice on whether the sanction reaches this company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HA0014",
+"partner": "Kalasag Infra",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 160000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Sinag Roadworks (FICTIONAL): Needs a completed road contract of PHP 20,472,500.00; largest is PHP 32,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 40,945,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"NOT_MET",
+"Kalasag Infra (FICTIONAL): Active record in the fictional register from 2026-09-01 to 2027-08-31.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R5",
+"Wait until the record ends, or choose another company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HA0014",
+"partner": "Kalasag Trading",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 64000000,
+"rules": [
+[
+"R1",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PhilGEPS Platinum registration expiry date on file.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PCAB contractor licence expiry date on file.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Sinag Roadworks (FICTIONAL): Needs a completed road contract of PHP 20,472,500.00; largest is PHP 32,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 40,945,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No answer on file.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R1",
+"Add the PhilGEPS Platinum registration expiry date from the certificate.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"Add the PCAB contractor licence expiry date from the certificate.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R6",
+"File the affidavit on relations and the beneficial ownership declaration.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HF0005",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 64000000,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Largest is PHP 32,000,000.00, short of the PHP 33,437,993.86 needed by a gap of 4.5%. The law lets an old contract be adjusted to current prices, which could close a gap this small (up to 25% is our own cut-off, not the law's).",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 66,875,987.71 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Work out the price-index adjustment for the PHP 32,000,000.00 contract; it must reach PHP 33,437,993.86.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HF0005",
+"partner": "Tanglaw Civil Works",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 104000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Tanglaw Civil Works (FICTIONAL): Needs a completed road contract of PHP 33,437,993.86; largest is PHP 52,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 66,875,987.71 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HF0005",
+"partner": "Habagat Builders",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 110000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Habagat Builders (FICTIONAL): Needs a completed road contract of PHP 33,437,993.86; largest is PHP 55,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 66,875,987.71 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No record for this company, but it shares an owner with a company that has one in the fictional register. A person must review it.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R5",
+"Ask for ownership papers and get legal advice on whether the sanction reaches this company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HF0005",
+"partner": "Kalasag Infra",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 160000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Kalasag Infra (FICTIONAL): Needs a completed road contract of PHP 33,437,993.86; largest is PHP 80,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 66,875,987.71 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"NOT_MET",
+"Kalasag Infra (FICTIONAL): Active record in the fictional register from 2026-09-01 to 2027-08-31.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R5",
+"Wait until the record ends, or choose another company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HF0005",
+"partner": "Kalasag Trading",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 64000000,
+"rules": [
+[
+"R1",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PhilGEPS Platinum registration expiry date on file.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PCAB contractor licence expiry date on file.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): Largest is PHP 32,000,000.00, short of the PHP 33,437,993.86 needed by a gap of 4.5%. The law lets an old contract be adjusted to current prices, which could close a gap this small (up to 25% is our own cut-off, not the law's). Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 66,875,987.71 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No answer on file.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R1",
+"Add the PhilGEPS Platinum registration expiry date from the certificate.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"Add the PCAB contractor licence expiry date from the certificate.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"Work out the price-index adjustment for the PHP 32,000,000.00 contract; it must reach PHP 33,437,993.86.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R6",
+"File the affidavit on relations and the beneficial ownership declaration.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HG0006",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 64000000,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"NOT_MET",
+"Needs a completed road contract of PHP 46,918,072.19; largest is PHP 32,000,000.00 (gap 46.6%).",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 93,836,144.38 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Bid in a joint venture with a partner whose largest completed road contract is at least PHP 46,918,072.19, or complete one of that size first.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HG0006",
+"partner": "Tanglaw Civil Works",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 104000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Tanglaw Civil Works (FICTIONAL): Needs a completed road contract of PHP 46,918,072.19; largest is PHP 52,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 93,836,144.38 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HG0006",
+"partner": "Habagat Builders",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 110000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Habagat Builders (FICTIONAL): Needs a completed road contract of PHP 46,918,072.19; largest is PHP 55,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 93,836,144.38 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No record for this company, but it shares an owner with a company that has one in the fictional register. A person must review it.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R5",
+"Ask for ownership papers and get legal advice on whether the sanction reaches this company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HG0006",
+"partner": "Kalasag Infra",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 160000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Kalasag Infra (FICTIONAL): Needs a completed road contract of PHP 46,918,072.19; largest is PHP 80,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 93,836,144.38 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"NOT_MET",
+"Kalasag Infra (FICTIONAL): Active record in the fictional register from 2026-09-01 to 2027-08-31.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R5",
+"Wait until the record ends, or choose another company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HG0006",
+"partner": "Kalasag Trading",
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 64000000,
+"rules": [
+[
+"R1",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PhilGEPS Platinum registration expiry date on file.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PCAB contractor licence expiry date on file.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No completed road contract is declared; PHP 46,918,072.19 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 93,836,144.38 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No answer on file.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R1",
+"Add the PhilGEPS Platinum registration expiry date from the certificate.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"Add the PCAB contractor licence expiry date from the certificate.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"Declare the largest completed road contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R6",
+"File the affidavit on relations and the beneficial ownership declaration.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HD0117",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"NOT_MET",
+"Needs a completed drainage contract of PHP 9,769,000.00; largest is PHP 6,500,000.00 (gap 50.3%).",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 19,538,000.00 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Bid in a joint venture with a partner whose largest completed drainage contract is at least PHP 9,769,000.00, or complete one of that size first.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HD0117",
+"partner": "Tanglaw Civil Works",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 42000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Tanglaw Civil Works (FICTIONAL): Needs a completed drainage contract of PHP 9,769,000.00; largest is PHP 21,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 19,538,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HD0117",
+"partner": "Habagat Builders",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No completed drainage contract is declared; PHP 9,769,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 19,538,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No record for this company, but it shares an owner with a company that has one in the fictional register. A person must review it.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed drainage contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Ask for ownership papers and get legal advice on whether the sanction reaches this company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HD0117",
+"partner": "Kalasag Infra",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Kalasag Infra (FICTIONAL): No completed drainage contract is declared; PHP 9,769,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 19,538,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"NOT_MET",
+"Kalasag Infra (FICTIONAL): Active record in the fictional register from 2026-09-01 to 2027-08-31.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed drainage contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Wait until the record ends, or choose another company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HD0117",
+"partner": "Kalasag Trading",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PhilGEPS Platinum registration expiry date on file.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PCAB contractor licence expiry date on file.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No completed drainage contract is declared; PHP 9,769,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 19,538,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No answer on file.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R1",
+"Add the PhilGEPS Platinum registration expiry date from the certificate.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"Add the PCAB contractor licence expiry date from the certificate.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"Declare the largest completed drainage contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R6",
+"File the affidavit on relations and the beneficial ownership declaration.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HH0058",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Largest is PHP 6,500,000.00, short of the PHP 7,203,000.00 needed by a gap of 10.8%. The law lets an old contract be adjusted to current prices, which could close a gap this small (up to 25% is our own cut-off, not the law's).",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 14,406,000.00 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Work out the price-index adjustment for the PHP 6,500,000.00 contract; it must reach PHP 7,203,000.00.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HH0058",
+"partner": "Tanglaw Civil Works",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 42000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Tanglaw Civil Works (FICTIONAL): Needs a completed drainage contract of PHP 7,203,000.00; largest is PHP 21,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 14,406,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HH0058",
+"partner": "Habagat Builders",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): Largest is PHP 6,500,000.00, short of the PHP 7,203,000.00 needed by a gap of 10.8%. The law lets an old contract be adjusted to current prices, which could close a gap this small (up to 25% is our own cut-off, not the law's). Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 14,406,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No record for this company, but it shares an owner with a company that has one in the fictional register. A person must review it.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Work out the price-index adjustment for the PHP 6,500,000.00 contract; it must reach PHP 7,203,000.00.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Ask for ownership papers and get legal advice on whether the sanction reaches this company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HH0058",
+"partner": "Kalasag Infra",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): Largest is PHP 6,500,000.00, short of the PHP 7,203,000.00 needed by a gap of 10.8%. The law lets an old contract be adjusted to current prices, which could close a gap this small (up to 25% is our own cut-off, not the law's). Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 14,406,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"NOT_MET",
+"Kalasag Infra (FICTIONAL): Active record in the fictional register from 2026-09-01 to 2027-08-31.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Work out the price-index adjustment for the PHP 6,500,000.00 contract; it must reach PHP 7,203,000.00.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Wait until the record ends, or choose another company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HH0058",
+"partner": "Kalasag Trading",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PhilGEPS Platinum registration expiry date on file.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PCAB contractor licence expiry date on file.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): Largest is PHP 6,500,000.00, short of the PHP 7,203,000.00 needed by a gap of 10.8%. The law lets an old contract be adjusted to current prices, which could close a gap this small (up to 25% is our own cut-off, not the law's). Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 14,406,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No answer on file.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R1",
+"Add the PhilGEPS Platinum registration expiry date from the certificate.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"Add the PCAB contractor licence expiry date from the certificate.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"Work out the price-index adjustment for the PHP 6,500,000.00 contract; it must reach PHP 7,203,000.00.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R6",
+"File the affidavit on relations and the beneficial ownership declaration.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HN0167",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"NOT_MET",
+"Needs a completed drainage contract of PHP 14,406,000.00; largest is PHP 6,500,000.00 (gap 121.6%).",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 28,812,000.00 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Bid in a joint venture with a partner whose largest completed drainage contract is at least PHP 14,406,000.00, or complete one of that size first.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HN0167",
+"partner": "Tanglaw Civil Works",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 42000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"MET",
+"Tanglaw Civil Works (FICTIONAL): Needs a completed drainage contract of PHP 14,406,000.00; largest is PHP 21,000,000.00. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 28,812,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HN0167",
+"partner": "Habagat Builders",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No completed drainage contract is declared; PHP 14,406,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 28,812,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No record for this company, but it shares an owner with a company that has one in the fictional register. A person must review it.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed drainage contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Ask for ownership papers and get legal advice on whether the sanction reaches this company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HN0167",
+"partner": "Kalasag Infra",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Kalasag Infra (FICTIONAL): No completed drainage contract is declared; PHP 14,406,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 28,812,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"NOT_MET",
+"Kalasag Infra (FICTIONAL): Active record in the fictional register from 2026-09-01 to 2027-08-31.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed drainage contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Wait until the record ends, or choose another company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HN0167",
+"partner": "Kalasag Trading",
+"work_type": "DRAINAGE"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 13000000,
+"rules": [
+[
+"R1",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PhilGEPS Platinum registration expiry date on file.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PCAB contractor licence expiry date on file.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No completed drainage contract is declared; PHP 14,406,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 28,812,000.00 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No answer on file.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R1",
+"Add the PhilGEPS Platinum registration expiry date from the certificate.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"Add the PCAB contractor licence expiry date from the certificate.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"Declare the largest completed drainage contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R6",
+"File the affidavit on relations and the beneficial ownership declaration.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HC0089",
+"work_type": "FLOOD_CONTROL"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": null,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"No completed flood control contract is declared; PHP 24,499,996.95 is needed.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 48,999,993.90 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed flood control contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HC0089",
+"partner": "Tanglaw Civil Works",
+"work_type": "FLOOD_CONTROL"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": null,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): No completed flood control contract is declared; PHP 24,499,996.95 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 48,999,993.90 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed flood control contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HC0089",
+"partner": "Habagat Builders",
+"work_type": "FLOOD_CONTROL"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": null,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): No completed flood control contract is declared; PHP 24,499,996.95 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 48,999,993.90 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"UNKNOWN",
+"Habagat Builders (FICTIONAL): No record for this company, but it shares an owner with a company that has one in the fictional register. A person must review it.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed flood control contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Ask for ownership papers and get legal advice on whether the sanction reaches this company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HC0089",
+"partner": "Kalasag Infra",
+"work_type": "FLOOD_CONTROL"
+},
+"expect": {
+"recommendation": "DO_NOT_PURSUE",
+"break_even_abc": null,
+"rules": [
+[
+"R1",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-08-31. The other partner also meets this.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Sinag Roadworks (FICTIONAL): Valid until 2027-06-30. The other partner also meets this.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): No completed flood control contract is declared; PHP 24,499,996.95 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 48,999,993.90 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"NOT_MET",
+"Kalasag Infra (FICTIONAL): Active record in the fictional register from 2026-09-01 to 2027-08-31.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Sinag Roadworks (FICTIONAL): Declared as filed. The other partner also meets this.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Declare the largest completed flood control contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"Wait until the record ends, or choose another company.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "24HC0089",
+"partner": "Kalasag Trading",
+"work_type": "FLOOD_CONTROL"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": null,
+"rules": [
+[
+"R1",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PhilGEPS Platinum registration expiry date on file.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No PCAB contractor licence expiry date on file.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Sinag Roadworks (FICTIONAL): No completed flood control contract is declared; PHP 24,499,996.95 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R4",
+"MET",
+"Sinag Roadworks (FICTIONAL): Capacity is PHP 100,000,000.00; at least PHP 48,999,993.90 is needed. Papers from any one partner are enough.",
+[
+"IRR-52.4.2.6",
+"IRR-52.2-b"
+]
+],
+[
+"R5",
+"MET",
+"Sinag Roadworks (FICTIONAL): No record in the fictional demo register. The other partner also meets this.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"UNKNOWN",
+"Kalasag Trading (FICTIONAL): No answer on file.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"UNKNOWN",
+"No joint venture agreement or joint licence is on file.",
+[
+"IRR-52.2-b"
+]
+]
+],
+"changes": [
+[
+"R1",
+"Add the PhilGEPS Platinum registration expiry date from the certificate.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"Add the PCAB contractor licence expiry date from the certificate.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"Declare the largest completed flood control contract, if there is one.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5",
+"IRR-52.2-b"
+]
+],
+[
+"R6",
+"File the affidavit on relations and the beneficial ownership declaration.",
+[
+"RA-81",
+"RA-82"
+]
+],
+[
+"R7",
+"Sign the joint venture agreement and get the joint licence.",
+[
+"IRR-52.2-b"
+]
+]
+]
+}
+},
+{
+"tool": "assess_bid",
+"input": {
+"contract_id": "25HA0014",
+"abc": 64000001,
+"work_type": "ROAD"
+},
+"expect": {
+"recommendation": "REVIEW_REQUIRED",
+"break_even_abc": 64000000,
+"rules": [
+[
+"R1",
+"MET",
+"Valid until 2027-08-31.",
+[
+"IRR-52.1"
+]
+],
+[
+"R2",
+"MET",
+"Valid until 2027-06-30.",
+[
+"IRR-52.4.2.3"
+]
+],
+[
+"R3",
+"UNKNOWN",
+"Largest is PHP 32,000,000.00, short of the PHP 32,000,000.50 needed by a gap of 0.0%. The law lets an old contract be adjusted to current prices, which could close a gap this small (up to 25% is our own cut-off, not the law's).",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+],
+[
+"R4",
+"MET",
+"Capacity is PHP 100,000,000.00; at least PHP 64,000,001.00 is needed.",
+[
+"IRR-52.4.2.6"
+]
+],
+[
+"R5",
+"MET",
+"No record in the fictional demo register.",
+[
+"RA-100",
+"RA-103",
+"RA-105"
+]
+],
+[
+"R6",
+"MET",
+"Declared as filed.",
+[
+"RA-81",
+"RA-82"
+]
+]
+],
+"changes": [
+[
+"R3",
+"Work out the price-index adjustment for the PHP 32,000,000.00 contract; it must reach PHP 32,000,000.50.",
+[
+"IRR-52.4.2.4",
+"IRR-52.4.2.5"
+]
+]
+]
+}
+},
+{
+"tool": "screen_company",
+"input": {
+"company": "Sinag Roadworks"
+},
+"expect": {
+"status": "NO_MATCH_IN_FICTIONAL_REGISTER",
+"message": "No match in the fictional register.",
+"recommendation": "NO_FINDING"
+}
+},
+{
+"tool": "screen_company",
+"input": {
+"company": "Habagat Builders"
+},
+"expect": {
+"status": "DOCUMENTED_RELATIONSHIP_REVIEW",
+"message": "This company has no record of its own. It shares an owner with a company that has an active record in the fictional register. The law can extend a sanction to related entities, so a person must review it. This does not mean the company is blacklisted.",
+"recommendation": "REVIEW_REQUIRED"
+}
+},
+{
+"tool": "screen_company",
+"input": {
+"company": "Kalasag Infra"
+},
+"expect": {
+"status": "RECORD_FOUND",
+"message": "Exact ID match: an active record in the fictional register, 2026-09-01 to 2027-08-31.",
+"recommendation": "DO_NOT_PURSUE"
+}
+},
+{
+"tool": "screen_company",
+"input": {
+"company": "Kalasag Trading"
+},
+"expect": {
+"status": "POSSIBLE_NAME_MATCH",
+"message": "Possible match on name only with Kalasag Infra (FICTIONAL). Identity not established, and no ownership link is on file.",
+"recommendation": "REVIEW_REQUIRED"
+}
+},
+{
+"tool": "screen_company",
+"input": {
+"company": "Tanglaw Civil Works"
+},
+"expect": {
+"status": "NO_MATCH_IN_FICTIONAL_REGISTER",
+"message": "No match in the fictional register.",
+"recommendation": "NO_FINDING"
+}
+},
+{
+"tool": "screen_company",
+"input": {
+"company": "ROVILLA CONSTRUCTION"
+},
+"expect": {
+"status": "NOT_CHECKED",
+"message": "Not checked: no official blacklist source connected.",
+"recommendation": "NOT_CHECKED"
+}
+},
+{
+"tool": "screen_company",
+"input": {
+"company": "Nobody Inc"
+},
+"expect": {
+"status": "NOT_CHECKED",
+"message": "Not checked: this name is not in our files, and no official blacklist source is connected.",
+"recommendation": "NOT_CHECKED"
+}
+}
+]

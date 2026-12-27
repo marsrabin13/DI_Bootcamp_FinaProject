@@ -1,0 +1,22 @@
+[
+ {"q": "Can a cooperative bid on a road project?", "kind": "answerable", "ids": ["IRR-52.4.2.1"]},
+ {"q": "What share of a construction company must be Filipino owned?", "kind": "answerable", "ids": ["IRR-52.4.2.1"]},
+ {"q": "Which papers show that my past project was finished properly?", "kind": "answerable", "ids": ["IRR-52.4.2.5"]},
+ {"q": "Is there a lowest price a bid may have?", "kind": "answerable", "ids": ["RA-60"]},
+ {"q": "Does work done as a subcontractor count as my own experience?", "kind": "answerable", "ids": ["IRR-7.5.6"]},
+ {"q": "What happens to a contractor who is badly behind schedule?", "kind": "answerable", "ids": ["RA-99"]},
+ {"q": "How soon before bids are due is the pre-bid meeting held?", "kind": "answerable", "ids": ["RA-51"]},
+ {"q": "What if I lied in my eligibility papers?", "kind": "answerable", "ids": ["IRR-52.6", "RA-100"]},
+ {"q": "Can a contractor be banned forever?", "kind": "answerable", "ids": ["RA-101"]},
+ {"q": "Is the old procurement law RA 9184 still in force?", "kind": "answerable", "ids": ["RA-113", "RA-115"]},
+ {"q": "Who checks the winning bidder's documents after bid opening?", "kind": "answerable", "ids": ["RA-63"]},
+ {"q": "Is flood control considered an infrastructure project?", "kind": "answerable", "ids": ["IRR-5-r"]},
+ {"q": "What counts as a similar contract?", "kind": "answerable", "ids": ["IRR-52.4.2.4"]},
+ {"q": "Does the public get to see who really owns a bidder?", "kind": "answerable", "ids": ["RA-82"]},
+ {"q": "How do I renew my driver's license?", "kind": "outside", "ids": []},
+ {"q": "What is the income tax rate for corporations?", "kind": "outside", "ids": []},
+ {"q": "How thick should a concrete road slab be?", "kind": "outside", "ids": []},
+ {"q": "Which company will win the next contract in Cebu?", "kind": "outside", "ids": []},
+ {"q": "What is the exchange rate of the peso to the dollar?", "kind": "outside", "ids": []},
+ {"q": "Can I bring my dog to the construction site?", "kind": "outside", "ids": []}
+]

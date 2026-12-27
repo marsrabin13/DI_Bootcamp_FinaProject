@@ -1,0 +1,22 @@
+[
+ {"q": "Do I need a Filipino partner if my company is foreign?", "kind": "answerable", "ids": ["IRR-52.4.2.2", "IRR-52.4.2.1"]},
+ {"q": "My licence covers building work. Is that enough to bid?", "kind": "answerable", "ids": ["IRR-52.4.2.3", "IRR-5-t"]},
+ {"q": "Who decides which bid wins, the cheapest one?", "kind": "answerable", "ids": ["RA-61"]},
+ {"q": "Can I hand part of the job to another builder?", "kind": "answerable", "ids": ["IRR-7.5.1.1", "RA-100"]},
+ {"q": "How many years is a first-time blacklisted contractor out?", "kind": "answerable", "ids": ["RA-100"]},
+ {"q": "I run a small firm with no past projects. Can I still join?", "kind": "answerable", "ids": ["IRR-52.4.2.4"]},
+ {"q": "What do they multiply my net assets by?", "kind": "answerable", "ids": ["IRR-52.4.2.6"]},
+ {"q": "My wife works for the agency. Is that a problem?", "kind": "answerable", "ids": ["RA-81"]},
+ {"q": "What is the most an agency can pay for a project?", "kind": "answerable", "ids": ["RA-60", "RA-5-a"]},
+ {"q": "Can the project start before the land is acquired?", "kind": "answerable", "ids": ["IRR-8.1"]},
+ {"q": "What happens if I win but refuse to sign?", "kind": "answerable", "ids": ["RA-99", "RA-56"]},
+ {"q": "Where are blacklisted firms published?", "kind": "answerable", "ids": ["RA-103"]},
+ {"q": "Who sits on the committee that opens the bids?", "kind": "answerable", "ids": ["IRR-5-f"]},
+ {"q": "Are there other ways to buy besides open bidding?", "kind": "answerable", "ids": ["RA-26"]},
+ {"q": "How do I get a visa for my foreign engineer?", "kind": "outside", "ids": []},
+ {"q": "What is the best brand of excavator?", "kind": "outside", "ids": []},
+ {"q": "How many holidays do workers get each year?", "kind": "outside", "ids": []},
+ {"q": "What time does the city hall close?", "kind": "outside", "ids": []},
+ {"q": "Can you write me a cover letter?", "kind": "outside", "ids": []},
+ {"q": "How do I fix a cracked bridge beam?", "kind": "outside", "ids": []}
+]

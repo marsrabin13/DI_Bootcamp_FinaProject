@@ -1,0 +1,22 @@
+served int8 {'random': {'macro_f1': 0.952104, 'macro_f1_ci95': [0.8889, 1.0], 'accuracy': 0.9831, 'errors': 3, 'n': 178}, 'hard': {'macro_f1': 1.0, 'macro_f1_ci95': [1.0, 1.0], 'accuracy': 1.0, 'errors': 0, 'n': 119}, 'rare': {'macro_f1': 0.908653, 'macro_f1_ci95': [0.7718, 0.9905], 'accuracy': 0.9333, 'errors': 4, 'n': 60}}
+kappa 1.0 disagreements 0 shipped finetuned_minilm threshold 0.55 thin classes (<15 test items in random+hard): ['BRIDGE', 'DRAINAGE', 'OTHER']
+random 178 {'ROAD': 69, 'BRIDGE': 5, 'DRAINAGE': 7, 'FLOOD_CONTROL': 28, 'BUILDING': 64, 'OTHER': 5} {'answered': 176, 'abstained': 2, 'accuracy_when_answered': 0.983}
+   keyword {'macro_f1': 0.667387, 'macro_f1_ci95': [0.5716, 0.745], 'accuracy': 0.7978, 'errors': 36, 'n': 178}
+   keyword_clean {'macro_f1': 0.682406, 'macro_f1_ci95': [0.585, 0.7603], 'accuracy': 0.809, 'errors': 34, 'n': 178}
+   tfidf_lr {'macro_f1': 0.961642, 'macro_f1_ci95': [0.9095, 0.9916], 'accuracy': 0.9663, 'errors': 6, 'n': 178}
+   frozen_minilm_lr {'macro_f1': 0.922021, 'macro_f1_ci95': [0.8453, 0.9749], 'accuracy': 0.9551, 'errors': 8, 'n': 178}
+   finetuned_minilm {'macro_f1': 0.939777, 'macro_f1_ci95': [0.8661, 0.9906], 'accuracy': 0.9775, 'errors': 4, 'n': 178}
+hard 119 {'ROAD': 53, 'BRIDGE': 4, 'DRAINAGE': 4, 'FLOOD_CONTROL': 33, 'BUILDING': 21, 'OTHER': 4} {'answered': 119, 'abstained': 0, 'accuracy_when_answered': 1.0}
+   keyword {'macro_f1': 0.511688, 'macro_f1_ci95': [0.4257, 0.6141], 'accuracy': 0.6471, 'errors': 42, 'n': 119}
+   keyword_clean {'macro_f1': 0.684249, 'macro_f1_ci95': [0.5833, 0.799], 'accuracy': 0.8403, 'errors': 19, 'n': 119}
+   tfidf_lr {'macro_f1': 0.935329, 'macro_f1_ci95': [0.8415, 1.0], 'accuracy': 0.9748, 'errors': 3, 'n': 119}
+   frozen_minilm_lr {'macro_f1': 0.858979, 'macro_f1_ci95': [0.7639, 0.9581], 'accuracy': 0.958, 'errors': 5, 'n': 119}
+   finetuned_minilm {'macro_f1': 1.0, 'macro_f1_ci95': [1.0, 1.0], 'accuracy': 1.0, 'errors': 0, 'n': 119}
+rare 60 {'ROAD': 22, 'BRIDGE': 12, 'DRAINAGE': 11, 'FLOOD_CONTROL': 4, 'BUILDING': 0, 'OTHER': 11} {'answered': 59, 'abstained': 1, 'accuracy_when_answered': 0.9661}
+   keyword {'macro_f1': 0.382258, 'macro_f1_ci95': [0.3043, 0.4551], 'accuracy': 0.5, 'errors': 30, 'n': 60}
+   keyword_clean {'macro_f1': 0.486512, 'macro_f1_ci95': [0.3907, 0.5824], 'accuracy': 0.5833, 'errors': 25, 'n': 60}
+   tfidf_lr {'macro_f1': 0.888104, 'macro_f1_ci95': [0.7578, 1.0], 'accuracy': 0.95, 'errors': 3, 'n': 60}
+   frozen_minilm_lr {'macro_f1': 0.847121, 'macro_f1_ci95': [0.7116, 0.9446], 'accuracy': 0.8667, 'errors': 8, 'n': 60}
+   finetuned_minilm {'macro_f1': 0.940558, 'macro_f1_ci95': [0.7874, 1.0], 'accuracy': 0.95, 'errors': 3, 'n': 60}
+{'keyword': {'only_finetuned_right': 105, 'only_other_right': 4, 'p_value': 0.0}, 'keyword_clean': {'only_finetuned_right': 75, 'only_other_right': 4, 'p_value': 0.0}, 'tfidf_lr': {'only_finetuned_right': 10, 'only_other_right': 5, 'p_value': 0.3018}, 'frozen_minilm_lr': {'only_finetuned_right': 16, 'only_other_right': 2, 'p_value': 0.0013}} {'keyword': 108, 'keyword_clean': 78, 'tfidf_lr': 12, 'frozen_minilm_lr': 21, 'finetuned_minilm': 7}
+unclear {'n': 3, 'model_abstained': 0}

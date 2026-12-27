@@ -1,0 +1,114 @@
+{
+ "sets": {
+  "retrieval_dev": {
+   "questions": 16,
+   "methods": {
+    "bm25": {
+     "answerable": 9,
+     "hit_at_1": 9,
+     "hit_at_3": 9,
+     "outside": 7,
+     "outside_refused": 7
+    },
+    "dense": {
+     "answerable": 9,
+     "hit_at_1": 8,
+     "hit_at_3": 8,
+     "outside": 7,
+     "outside_refused": 7
+    },
+    "hybrid": {
+     "answerable": 9,
+     "hit_at_1": 9,
+     "hit_at_3": 9,
+     "outside": 7,
+     "outside_refused": 7
+    }
+   },
+   "bait": 0
+  },
+  "retrieval_test": {
+   "questions": 20,
+   "methods": {
+    "bm25": {
+     "answerable": 14,
+     "hit_at_1": 12,
+     "hit_at_3": 12,
+     "outside": 4,
+     "outside_refused": 4
+    },
+    "dense": {
+     "answerable": 14,
+     "hit_at_1": 13,
+     "hit_at_3": 14,
+     "outside": 4,
+     "outside_refused": 4
+    },
+    "hybrid": {
+     "answerable": 14,
+     "hit_at_1": 13,
+     "hit_at_3": 14,
+     "outside": 4,
+     "outside_refused": 4
+    }
+   },
+   "bait": 2,
+   "bait_refused": 2
+  },
+  "retrieval_test2": {
+   "questions": 20,
+   "methods": {
+    "bm25": {
+     "answerable": 14,
+     "hit_at_1": 11,
+     "hit_at_3": 13,
+     "outside": 6,
+     "outside_refused": 6
+    },
+    "dense": {
+     "answerable": 14,
+     "hit_at_1": 9,
+     "hit_at_3": 10,
+     "outside": 6,
+     "outside_refused": 5
+    },
+    "hybrid": {
+     "answerable": 14,
+     "hit_at_1": 12,
+     "hit_at_3": 13,
+     "outside": 6,
+     "outside_refused": 5
+    }
+   },
+   "bait": 0
+  },
+  "retrieval_test3": {
+   "questions": 20,
+   "methods": {
+    "bm25": {
+     "answerable": 14,
+     "hit_at_1": 8,
+     "hit_at_3": 10,
+     "outside": 6,
+     "outside_refused": 6
+    },
+    "dense": {
+     "answerable": 14,
+     "hit_at_1": 5,
+     "hit_at_3": 7,
+     "outside": 6,
+     "outside_refused": 6
+    },
+    "hybrid": {
+     "answerable": 14,
+     "hit_at_1": 10,
+     "hit_at_3": 11,
+     "outside": 6,
+     "outside_refused": 6
+    }
+   },
+   "bait": 0
+  }
+ },
+ "shipped": "hybrid"
+}

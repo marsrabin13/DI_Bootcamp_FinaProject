@@ -1,0 +1,11 @@
+officials.csv.gz is a database derived from real, public election results.
+
+Credit: Leung, R. et al. (2026), OpenHalalan: The Philippine National and Local Election Dataset, Zenodo, https://doi.org/10.5281/zenodo.17783099, ODbL v1.0, via BetterGov.ph. Derived from COMELEC results.
+Taken from github.com/bettergovph/officials-network-graph, commit b87e8fd.
+Changes: only winners were kept; sex, votes and party were removed; office and place names were put in ordinary capitals.
+
+This database is made available under the Open Database License (ODbL) v1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+If you share it, or a database made from it, keep this credit and the same licence.
+
+A person on this list won an election. The list says nothing about their conduct, business or family.

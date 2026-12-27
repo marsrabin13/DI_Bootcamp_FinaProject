@@ -1,0 +1,60 @@
+{'keyword': {'macro_f1': 0.6955, 'accuracy': 0.7}, 'keyword_clean': {'macro_f1': 0.7676, 'accuracy': 0.775}}
+tfidf {'macro_f1': 0.9161, 'accuracy': 0.9333, 'log_loss': 0.1931, 'C': 100}
+frozen {'macro_f1': 0.9217, 'accuracy': 0.9333, 'log_loss': 0.2695, 'C': 3}
+{'lr': 3e-05, 'epoch': 1, 'train_loss': 1.4379, 'macro_f1': 0.7256, 'accuracy': 0.8333, 'log_loss': 0.5874, 'seconds': 29.4}
+{'lr': 3e-05, 'epoch': 2, 'train_loss': 0.3105, 'macro_f1': 0.9206, 'accuracy': 0.9417, 'log_loss': 0.1516, 'seconds': 29.6}
+{'lr': 3e-05, 'epoch': 3, 'train_loss': 0.1189, 'macro_f1': 0.9452, 'accuracy': 0.9583, 'log_loss': 0.1252, 'seconds': 28.5}
+{'lr': 3e-05, 'epoch': 4, 'train_loss': 0.0491, 'macro_f1': 0.9535, 'accuracy': 0.9667, 'log_loss': 0.1098, 'seconds': 28.4}
+{'lr': 3e-05, 'epoch': 5, 'train_loss': 0.0344, 'macro_f1': 0.9516, 'accuracy': 0.9667, 'log_loss': 0.1121, 'seconds': 28.4}
+{'lr': 3e-05, 'epoch': 6, 'train_loss': 0.0218, 'macro_f1': 0.9452, 'accuracy': 0.9583, 'log_loss': 0.1317, 'seconds': 28.8}
+{'lr': 3e-05, 'epoch': 7, 'train_loss': 0.0153, 'macro_f1': 0.9571, 'accuracy': 0.9667, 'log_loss': 0.1148, 'seconds': 27.9}
+{'lr': 3e-05, 'epoch': 8, 'train_loss': 0.0149, 'macro_f1': 0.9555, 'accuracy': 0.9667, 'log_loss': 0.1191, 'seconds': 29.5}
+{'lr': 6e-05, 'epoch': 1, 'train_loss': 1.2551, 'macro_f1': 0.8369, 'accuracy': 0.875, 'log_loss': 0.3245, 'seconds': 29.1}
+{'lr': 6e-05, 'epoch': 2, 'train_loss': 0.1906, 'macro_f1': 0.9496, 'accuracy': 0.9667, 'log_loss': 0.1224, 'seconds': 29.0}
+{'lr': 6e-05, 'epoch': 3, 'train_loss': 0.058, 'macro_f1': 0.9452, 'accuracy': 0.9583, 'log_loss': 0.1537, 'seconds': 29.2}
+{'lr': 6e-05, 'epoch': 4, 'train_loss': 0.0283, 'macro_f1': 0.9458, 'accuracy': 0.9583, 'log_loss': 0.1564, 'seconds': 28.4}
+{'lr': 6e-05, 'epoch': 5, 'train_loss': 0.0146, 'macro_f1': 0.9471, 'accuracy': 0.9583, 'log_loss': 0.1158, 'seconds': 28.5}
+{'lr': 6e-05, 'epoch': 6, 'train_loss': 0.0072, 'macro_f1': 0.9575, 'accuracy': 0.9667, 'log_loss': 0.1446, 'seconds': 28.5}
+{'lr': 6e-05, 'epoch': 7, 'train_loss': 0.0036, 'macro_f1': 0.9575, 'accuracy': 0.9667, 'log_loss': 0.1349, 'seconds': 28.3}
+{'lr': 6e-05, 'epoch': 8, 'train_loss': 0.0037, 'macro_f1': 0.9575, 'accuracy': 0.9667, 'log_loss': 0.1367, 'seconds': 28.3}
+{
+ "n_train": 718,
+ "n_validation": 120,
+ "seed": 20261227,
+ "max_len": 112,
+ "validation": {
+  "keyword": {
+   "macro_f1": 0.6955,
+   "accuracy": 0.7
+  },
+  "keyword_clean": {
+   "macro_f1": 0.7676,
+   "accuracy": 0.775
+  },
+  "tfidf_lr": {
+   "macro_f1": 0.9161,
+   "accuracy": 0.9333,
+   "log_loss": 0.1931,
+   "C": 100
+  },
+  "frozen_minilm_lr": {
+   "macro_f1": 0.9217,
+   "accuracy": 0.9333,
+   "log_loss": 0.2695,
+   "C": 3
+  },
+  "finetuned_minilm": {
+   "macro_f1": 0.9575,
+   "accuracy": 0.9667,
+   "log_loss": 0.1348,
+   "lr": 6e-05,
+   "epoch": 7
+  }
+ },
+ "temperature": 1.55,
+ "abstain_threshold": 0.55,
+ "abstain_rule": "lowest threshold with at least 98% accuracy on accepted validation answers",
+ "validation_accepted": 117,
+ "validation_accepted_accuracy": 0.9829,
+ "shipped": "finetuned_minilm"
+}
